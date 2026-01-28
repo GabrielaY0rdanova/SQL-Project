@@ -1,0 +1,3 @@
+CREATE DATABASE data_nerd;
+
+-- DROP DATABASE IF EXISTS sql_course;
