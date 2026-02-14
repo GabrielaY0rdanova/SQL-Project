@@ -240,3 +240,21 @@ From the analysis, several general insights emerged:
 ### Closing Thoughts
 
 This project enhanced my SQL skills and provided valuable insights into the data analyst job market. The findings from the analysis serve as a guide to prioritizing skill development and job search efforts. Aspiring data analysts can better position themselves in a competitive job market by focusing on high-demand, high-salary skills. This exploration highlights the importance of continuous learning and adaptation to emerging trends in the field of data analytics.
+
+---
+
+## 🎓 Credits & Inspiration
+
+This project was inspired by a **guided SQL tutorial and project** by [**Luke Barousse**](https://www.youtube.com/@LukeBarousse), which provided a practical framework for analyzing job posting datasets and writing effective SQL queries.  
+
+- Tutorial Video: [*Data Analysis with SQL*](https://www.youtube.com/watch?v=7mz73uXD9DA) by Luke Barousse
+
+---
+
+## 🌟 About Me
+
+Hi! I'm Gabriela Yordanova. With experience in pharmacy and real estate, I developed strong analytical thinking, attention to detail, and problem-solving skills in fast-paced, customer-focused environments.
+
+I am transitioning into data analysis, learning SQL, data cleaning, visualization, and modeling, while working on hands-on projects to build a portfolio of actionable insights.
+
+I am passionate about using data to drive decisions and eager to contribute my analytical mindset and transferable experience to a data-driven team.
